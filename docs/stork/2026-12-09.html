@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Literature Digest 2026-12-09</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 960px; margin: 32px auto; line-height: 1.5; color: #1f2933; }
+    article { border-bottom: 1px solid #d9e2ec; padding: 20px 0; }
+    .meta { color: #52606d; font-size: 14px; }
+    .score { font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>Literature Digest 2026-12-09</h1>
+  <p>Profile: <code>default</code>. Total recommendations: 10.</p>
+  <article>
+  <h2>1. WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On</h2>
+  <p class="meta">arXiv · Unknown venue · 2026</p>
+  <p class="score">Score: 20.0</p>
+  <p><strong>Reason:</strong> recent publication</p>
+  <p><strong>Innovation:</strong> Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework.</p>
+  <p><a href="http://arxiv.org/abs/2612.13700v1">Open record</a></p>
+  
+  <details><summary>Abstract</summary><p>Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/</p></details>
+</article>
+<article>
+  <h2>2. TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images</h2>
+  <p class="meta">arXiv · Unknown venue · 2026</p>
+  <p class="score">Score: 20.0</p>
+  <p><strong>Reason:</strong> recent publication</p>
+  <p><strong>Innovation:</strong> We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI).</p>
+  <p><a href="http://arxiv.org/abs/2612.13699v1">Open record</a></p>
+  
+  <details><summary>Abstract</summary><p>Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and strong versus weak inter-image dependencies. We evaluate ten representative MLLMs under four protocols: Direct, Tool, Tool Search, and Code. The tool-based protocols expose 61 single- and multi-image visual tools. Beyond final-answer accuracy, our flexible process-level evaluation measures trajectory intent, step correctness, and tool-use efficiency while accommodating equivalent operations and valid execution orders. Results reveal a substantial capability gap: the strongest model reaches only 62.86% accuracy, while specialized TWI models remain below 29%. Tool access is not uniformly beneficial, improving GPT-5.4 Thinking by 11.16 percentage points but reducing Thyme by 4.92 points. Moreover, most models severely underuse multi-image tools relative to expert trajectories, and higher-quality trajectories consistently align with better final-answer accuracy. Together, these findings show that effective TWMI depends not on tool access alone, but on an agent&#x27;s ability to select and coordinate appropriate visual operations across images. Code is available at https://github.com/lxysl/TWMI-Bench.</p></details>
+</article>
+<article>
+  <h2>3. GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning</h2>
+  <p class="meta">arXiv · Unknown venue · 2026</p>
+  <p class="score">Score: 20.0</p>
+  <p><strong>Reason:</strong> recent publication</p>
+  <p><strong>Innovation:</strong> We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. Experiments demonstrate improved geometric perception and spatial reasoning, with all public benchmark results obtained from RGB input alone.</p>
+  <p><a href="http://arxiv.org/abs/2612.13697v1">Open record</a></p>
+  
+  <details><summary>Abstract</summary><p>An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated camera encoder integrates supplied camera parameters into the multimodal representation, where camera tokens interact with geometric and semantic features through shared attention. Joint geometric and language learning couples camera estimation with depth and three-dimensional scene structure, retaining geometric supervision as the model learns to answer spatial questions. The same camera interface supports RGB-only inference through learned queries, allowing scene reconstruction and spatial reasoning directly from images. Experiments demonstrate improved geometric perception and spatial reasoning, with all public benchmark results obtained from RGB input alone. GeoCompass achieves the highest RE-VSI average among the evaluated models below 7B and the highest MindCube score among the compared methods. Our code, checkpoints, and data will be publicly available soon.</p></details>
+</article>
+<article>
+  <h2>4. Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation</h2>
+  <p class="meta">arXiv · Unknown venue · 2026</p>
+  <p class="score">Score: 20.0</p>
+  <p><strong>Reason:</strong> recent publication</p>
+  <p><strong>Innovation:</strong> We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion.</p>
+  <p><a href="http://arxiv.org/abs/2612.13678v1">Open record</a></p>
+  
+  <details><summary>Abstract</summary><p>Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at https://program2video.github.io/</p></details>
+</article>
+<article>
+  <h2>5. ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks</h2>
+  <p class="meta">arXiv · Unknown venue · 2026</p>
+  <p class="score">Score: 20.0</p>
+  <p><strong>Reason:</strong> recent publication</p>
+  <p><strong>Innovation:</strong> We propose ORBIT (Online Robust Battery- Aware Inference Scheduling on Two Timescales), which combines hardware profiling with online Lyapunov scheduling.</p>
+  <p><a href="http://arxiv.org/abs/2612.13674v1">Open record</a></p>
+  
+  <details><summary>Abstract</summary><p>Future Low Earth Orbit (LEO) satellites will pro- cess imagery in orbit to deliver near-real-time analysis without downlinking raw data. Vision-language models (VLMs) provide broad visual recognition through large-scale image-text pretrain- ing, but their quality and resource costs vary across model scales. More capable VLMs often require larger memory footprints and may not fit on one satellite. Their collaborative execution must also contend with periodic eclipse, instantaneous power caps, and time-varying inter-satellite links. These coupled constraints re- quire a scheduler that coordinates split inference while preserving long-term operation. We propose ORBIT (Online Robust Battery- Aware Inference Scheduling on Two Timescales), which combines hardware profiling with online Lyapunov scheduling. Profiling identifies a compact set of deployable configurations, while the per-slot scheduler controls task admission, model tier, and serving mode from the current system state. For any strictly cycle-feasible quality target, ORBIT satisfies the per-source constraints with an O(1/V) secondary total-quality gap to the best cycle-level zero- deficit comparator and O(V) average virtual-queue backlog. The Lyapunov control weight V governs this trade-off. We further establish a disturbance-aware cycle-level recovery condition for queue stability across zero-harvest eclipse intervals. We calibrate all inference costs on a Jetson Orin NX using six VLMs from 2B to 7B parameters and evaluate ORBIT on real Starlink ephemeris traces. The results characterize its availability-quality trade-off across varied energy, load, and connectivity conditions. On the four-satellite mainline, ORBIT sustains the 7B split with 2.0% downtime and satisfies the 5% service-level agreement (SLA).</p></details>
+</article>
+<article>
+  <h2>6. Torsion points of spectral curves, marked two-valued groups and elliptic $R$-matrices</h2>
+  <p class="meta">arXiv · Unknown venue · 2026</p>
+  <p class="score">Score: 20.0</p>
+  <p><strong>Reason:</strong> recent publication</p>
+  <p><strong>Innovation:</strong> A three-dimensional Frobenius manifold carries a family of spectral two-valued groups $E_p/\{\pm1\}$, where $E_p\colon w^2=\det(λ-L_{e_2})$ is the spectral curve. For Dubrovin&#x27;s polynomial potentials of types $B_3$ and $H_3$ this two-valued group has a distinguished element of order two, respectively three, whose spectral coordinate is a polynomial in the flat coordinates; for $A_3$ there is no such element, even a rational one.</p>
+  <p><a href="http://arxiv.org/abs/2612.13638v1">Open record</a></p>
+  
+  <details><summary>Abstract</summary><p>A three-dimensional Frobenius manifold carries a family of spectral two-valued groups $E_p/\{\pm1\}$, where $E_p\colon w^2=\det(λ-L_{e_2})$ is the spectral curve. For Dubrovin&#x27;s polynomial potentials of types $B_3$ and $H_3$ this two-valued group has a distinguished element of order two, respectively three, whose spectral coordinate is a polynomial in the flat coordinates; for $A_3$ there is no such element, even a rational one. In suitable coordinates the three spectral curves are the classical normal forms of elliptic curves with no marked point, with a marked point of order two and of order three, so the flat coordinates generate the rings of modular forms for $SL_2(\mathbb{Z})$, $Γ_0(2)$ and $Γ_1(3)$. The maps forgetting the marked point are coverings of degrees $3$ and $8$ with monodromy groups $SL_2(\mathbb{F}_2)$ and $SL_2(\mathbb{F}_3)$, and the components of the discriminant correspond to the cusps. The cyclic isogenies defined by the marked points act on the flat coordinates by polynomial automorphisms inducing the Atkin--Lehner involutions $w_2$ and $w_3$. The marked spectral two-valued groups embed into the two-valued groups of Kummer surfaces associated with double covers of the spectral curves by curves of genus two; for $H_3$ the image lies in a four-element subgroup containing both two-element laws of $B_3$ and $H_3$. For the $N$-dimensional Baxter--Belavin $R$-matrix on the spectral curve, a normalised trace of the unitarity relation is a coordinate on $E_p/\{\pm1\}$ in which the two-valued group law is algebraic; in the trigonometric limit it becomes the Cayley cubic $X^2+Y^2+Z^2-XYZ=4$.</p></details>
+</article>
+<article>
+  <h2>7. FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation</h2>
+  <p class="meta">arXiv · Unknown venue · 2026</p>
+  <p class="score">Score: 20.0</p>
+  <p><strong>Reason:</strong> recent publication</p>
+  <p><strong>Innovation:</strong> To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. We further introduce weakness targets to support targeted analysis of model failure modes.</p>
+  <p><a href="http://arxiv.org/abs/2612.13637v1">Open record</a></p>
+  
+  <details><summary>Abstract</summary><p>Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. FORGE-Bench spans five industrial domains and evaluates six complementary dimensions: industrial logic and fact alignment, geometric integrity, physical plausibility, temporal consistency, reference and motion fidelity, and application usefulness. It comprises 500 carefully constructed text-image pairs and evaluates ten video generation models on the same tasks. Our evaluation uses evidence-grounded, axis-specific score caps for detected failures and scales the six-axis mean once by required-event coverage, accounting for missing essential events while preserving diagnostic scores. We further introduce weakness targets to support targeted analysis of model failure modes. Reaggregating complete cached judgments, the best-performing model achieves an event-gated overall score of 34.23 out of 100, averaged across its 500 tasks. Models struggle particularly with industrial logic and physical constraints, with mean event-gated axis scores of only 12.61 and 19.70 for industrial logic and fact alignment and physical plausibility, respectively.</p></details>
+</article>
+<article>
+  <h2>8. Safe Deployment-Time Learning from Untrusted Users</h2>
+  <p class="meta">arXiv · Unknown venue · 2026</p>
+  <p class="score">Score: 20.0</p>
+  <p><strong>Reason:</strong> recent publication</p>
+  <p><strong>Innovation:</strong> An agent learning after deployment must get labels for novel classes from users. We propose SafeDTL, where the agent&#x27;s visual evidence decides: the learner consents before a label joins a known class, an LLM synonym verdict stays a proposal until images under both names look alike, and repeatedly refuted claims are removed.</p>
+  <p><a href="http://arxiv.org/abs/2612.13633v1">Open record</a></p>
+  
+  <details><summary>Abstract</summary><p>An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent&#x27;s classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that shows only images the VLM accepts under a wrong name gets almost all false labels learned. We propose SafeDTL, where the agent&#x27;s visual evidence decides: the learner consents before a label joins a known class, an LLM synonym verdict stays a proposal until images under both names look alike, and repeatedly refuted claims are removed. Given the best of several attacker strings in full, a real LLM (GPT-5.6 Terra) proves as steerable as our worst case, and prompt hardening leaves the channel open. Across four benchmarks, SafeDTL holds the first attack to at most 2.2% and camouflaged false labels to at most 26.2% (DTL: 95.0-100.0%), changing clean accuracy by -1.1 to +2.0 points.</p></details>
+</article>
+<article>
+  <h2>9. SimNet++: From Real Captures to Physically Interactive Worlds</h2>
+  <p class="meta">arXiv · Unknown venue · 2026</p>
+  <p class="score">Score: 20.0</p>
+  <p><strong>Reason:</strong> recent publication</p>
+  <p><strong>Innovation:</strong> We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically interactive twins, with instance, part, articulation, material, and physical property annotations. To achieve accurate alignment to the real observations, we introduce a part-aware geometric alignment to fit rigid alignment, joint states, and local nonrigid corrections.</p>
+  <p><a href="http://arxiv.org/abs/2612.13621v1">Open record</a></p>
+  
+  <details><summary>Abstract</summary><p>Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations. We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically interactive twins, with instance, part, articulation, material, and physical property annotations. From a multi-view image capture of a scene, we reconstruct it as an editable, part-based scene program. The scene programs are constructed by multimodal LLM agents orchestrated to create reusable part-based object programs specifying objects, parts, joints, and physical properties. To achieve accurate alignment to the real observations, we introduce a part-aware geometric alignment to fit rigid alignment, joint states, and local nonrigid corrections. To produce physically interactive reconstructions, we use observation-grounded physical refinement, combining visual, geometric, and physical checks to guide reconstruction at both object and scene levels, addressing penetration, instability, and articulation motion.</p></details>
+</article>
+<article>
+  <h2>10. Pixel Clarity: Exploring, Coloring and Sharing Large Astronomical Images in the Cloud, Shown with Nancy Grace Roman Space Telescope Data</h2>
+  <p class="meta">arXiv · Unknown venue · 2026</p>
+  <p class="score">Score: 20.0</p>
+  <p><strong>Reason:</strong> recent publication</p>
+  <p><strong>Innovation:</strong> The Nancy Grace Roman Space Telescope images the near-infrared sky at close to Hubble&#x27;s resolution over a field about 200 times larger than that of Hubble&#x27;s infrared camera, and its data are processed, stored and analyzed largely in the cloud. We present, a free viewer for astronomical images, cubes and tables that runs in Visual Studio Code, as a desktop application, in Jupyter notebooks and as a self-contained web page.</p>
+  <p><a href="http://arxiv.org/abs/2612.13605v1">Open record</a></p>
+  
+  <details><summary>Abstract</summary><p>The Nancy Grace Roman Space Telescope images the near-infrared sky at close to Hubble&#x27;s resolution over a field about 200 times larger than that of Hubble&#x27;s infrared camera, and its data are processed, stored and analyzed largely in the cloud. We present, a free viewer for astronomical images, cubes and tables that runs in Visual Studio Code, as a desktop application, in Jupyter notebooks and as a self-contained web page. A data server running alongside the files sends the user&#x27;s computer only the portion of the image in view, so images much larger than the available memory can be explored over an ordinary internet connection. With Roman commissioning data stored in the cloud, a 73-gigapixel, six-filter composite of the Galactic Center opens over a home broadband connection in 10-16 seconds and zooms to full resolution in 3-4 seconds. Pixel Clarity reads 10 image formats, including FITS, ASDF with gwcs, HDF5 and HiPS, and it can search the MAST archive and open Roman files without downloading them. It builds color composites from any number of filters, with hues and color balance that can be adjusted interactively, and it can share a view as a single web page that preserves the underlying data values. We demonstrate these capabilities with composites of the Galactic Center, the Orion Nebula and the young cluster NGC 3324 in the Carina Nebula.</p></details>
+</article>
+</body>
+</html>
